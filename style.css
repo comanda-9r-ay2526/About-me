@@ -1,0 +1,43 @@
+h1 {
+    text-align: center;
+    margin-top: 15px;
+    color: white;
+}
+
+body {
+   background-image: url(texture3.jpg)
+}
+
+.hero-image{
+
+}
+
+.container, .box{
+    border: 3px solid;
+
+}
+
+.table {
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  width: 80%;           
+  max-width: 900px;     
+  margin: 2rem auto;    
+  border: 3px solid #082040;
+}
+
+
+table th,
+table td {
+  border: 1px solid #082040;
+  text-align: left;
+  padding: 12px;        
+  font-size: 16px;
+}
+
+table th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
